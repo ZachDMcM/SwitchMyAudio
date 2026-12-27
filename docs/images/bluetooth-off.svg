@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="104" viewBox="0 0 360 104">
+  <title>Bluetooth off</title>
+  <rect width="360" height="104" rx="19" fill="#10181e"/>
+  <rect x="1" y="1" width="358" height="102" rx="18" fill="none" stroke="#455463" stroke-width="2"/>
+  <path transform="translate(21 33) scale(1.58)" d="m6 6 12 12-6 5V1l6 5L6 18" stroke="#bccad3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="75" y="62" fill="#f6f9fc" font-size="31" font-weight="600" font-family="Segoe UI,Arial,sans-serif">Bluetooth</text>
+  <rect x="236" y="28" width="103" height="48" rx="24" fill="#3c4b58"/>
+  <circle cx="260" cy="52" r="17" fill="#f1f6fb"/>
+  <text x="306" y="60" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="bold" fill="#ffffff">OFF</text>
+</svg>

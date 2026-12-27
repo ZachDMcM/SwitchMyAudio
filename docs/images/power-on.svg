@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="104" viewBox="0 0 360 104">
+  <title>Headset on</title>
+  <rect width="360" height="104" rx="19" fill="#10181e"/>
+  <rect x="1" y="1" width="358" height="102" rx="18" fill="none" stroke="#347564" stroke-width="2"/>
+  <path transform="translate(21 33) scale(1.58)" d="M12 2v10m-5-7a9 9 0 1 0 10 0" stroke="#57f4ce" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="75" y="62" fill="#f6f9fc" font-size="31" font-weight="600" font-family="Segoe UI,Arial,sans-serif">Headset</text>
+  <rect x="236" y="28" width="103" height="48" rx="24" fill="#57f4ce"/>
+  <circle cx="315" cy="52" r="17" fill="#0f2a26"/>
+  <text x="268" y="60" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="bold" fill="#092e26">ON</text>
+</svg>
