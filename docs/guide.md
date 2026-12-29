@@ -18,6 +18,8 @@ Right-click `SwitchMyAudio-Setup.msi` and open **Properties → Digital Signatur
 
 Run the installer for your Windows account. Setup offers a desktop shortcut and startup at sign-in. If you already use another audio switcher, exit it first so the two apps don’t compete.
 
+Setup saves `License.txt` and `Third-party notices.txt` in `%LOCALAPPDATA%\Programs\SwitchMyAudio`. If you installed rc.5 before these files were included, exit SwitchMyAudio from the tray and run the latest installer to add them. Your saved device priorities stay in place.
+
 Connect each device once so Windows knows about it. Open SwitchMyAudio from Start or select the headphones near the clock.
 
 1. Open **Outputs**. Select **Add** next to your wireless headset, Bluetooth headphones and speakers. Use the arrows to put your first choice at the top.
