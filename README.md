@@ -20,9 +20,11 @@
   <a href="#compatibility">Compatibility</a>
 </p>
 
-> **Windows app in testing** · `1.0.0-rc.4` · x64
+> **Windows preview** · `1.0.0-rc.5` · Windows 10 x64 · .NET Framework 4.8
 >
-> The installer is private until launch. You can [try the demo](docs/demo/earbuds.md#bluetooth-headphones-and-desk-mic) in your browser today. This repository contains the demo and user guides. The Windows source code is private.
+> Ops Automators LLC digitally signs the app and installer. This repository contains the demo and user guides. The Windows source code is private.
+>
+> The installer is still in testing. We will add the download and checksum here at launch.
 
 ## Headset off. Speakers still silent?
 
@@ -55,7 +57,7 @@ Close the window to keep switching in the tray. Right-click the headphones near 
 
 ## Compatibility
 
-- **Windows** · Tested on one Windows 10 x64 PC with .NET Framework 4.8. Physical Windows 11 testing is still pending.
+- **Windows** · We tested playback and microphone switching on one Windows 10 x64 PC. The Windows 11 installation tests ran in a virtual machine without audio devices.
 - **Wireless headsets** · Direct detection depends on the receiver. We verified one USB receiver with the headset software closed.
 - **Other devices** · SwitchMyAudio uses the connection status Windows reports. If a receiver always appears available, turning off the headset may leave sound routed to it.
 

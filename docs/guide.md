@@ -2,11 +2,15 @@
 
 # Set up your desk
 
-You can [try the switches on GitHub](demo/earbuds.md#bluetooth-headphones-and-desk-mic) without a download. These steps cover the Windows x64 app, version `1.0.0-rc.4`. The installer is private until launch.
+You can [try the switches on GitHub](demo/earbuds.md#bluetooth-headphones-and-desk-mic) without a download. This guide covers `1.0.0-rc.5` for Windows 10 x64 with .NET Framework 4.8. Read the [compatibility notes](compatibility.md) before you start.
+
+The installer is still in testing. We will add the download and checksum here at launch.
 
 ## First run
 
-If you have the test installer, run `SwitchMyAudio-Setup.msi` for your Windows account. Setup offers a desktop shortcut and startup at sign-in. If you already use another audio switcher, exit it first so the two apps don’t compete.
+Right-click `SwitchMyAudio-Setup.msi` and open **Properties → Digital Signatures**. Select **Ops Automators LLC** and open **Details**. If the signature is missing or invalid, stop and [contact support](mailto:support@switchmyaudio.com).
+
+Run the installer for your Windows account. Setup offers a desktop shortcut and startup at sign-in. If you already use another audio switcher, exit it first so the two apps don’t compete.
 
 Connect each device once so Windows knows about it. Open SwitchMyAudio from Start or select the headphones near the clock.
 
@@ -16,6 +20,8 @@ Connect each device once so Windows knows about it. Open SwitchMyAudio from Star
 4. Choose **System Default** for both devices in your game or calling app. Close the SwitchMyAudio window. The tray icon stays near the clock.
 
 **Show offline** includes devices you’ve unplugged or disabled. You can rank them now and leave them in place. Removing a device from a list leaves it installed in Windows. If no ranked device is available, the app leaves that Windows default alone.
+
+If a headset uses separate game and chat channels, open **Settings**. Select **Leave call output to Windows** or **Leave call microphone to Windows** to keep a separate communications device. Set that device in Windows.
 
 ## Three setups to try
 
@@ -34,6 +40,8 @@ To stop both lists for a while, choose **Pause** for 15 minutes, one hour or unt
 ## Troubleshooting
 
 Open **Help** or press <kbd>F1</kbd> to see why a device was selected or skipped. Check the output and microphone separately.
+
+To get sound back immediately, pause switching in the tray. Open **Windows Settings → System → Sound** and choose your output and input. Check your call settings and both priority lists before you resume.
 
 <p align="center"><img src="images/help.png" width="510" alt="Help shows the wireless headset and headset mic selected ahead of Bluetooth headphones, speakers and the desk mic."></p>
 
@@ -59,7 +67,9 @@ SwitchMyAudio reads Windows device status and supported receiver events. It can 
 
 Preferences, device IDs, a settings backup and a diagnostic log stay under `%LOCALAPPDATA%\SwitchMyAudio`. **Help → Report a problem** creates a local summary you can review. It omits names, device IDs, paths, raw logs and audio. You decide whether to copy, save or share it.
 
-**Check for updates** contacts SwitchMyAudio.com only when you select it. The server sees your IP address. The request carries no settings or report. You choose whether to install an update. The version check may be unavailable until the first public release.
+**Check for updates** contacts SwitchMyAudio.com only when you select it. The server sees your IP address. The request carries no settings or report. You choose whether to install an update.
+
+**Leave a tip** checks whether the website can accept tips before opening your browser. Stripe handles any payment to Ops Automators LLC. The app never sees your card details. All features are free.
 
 ## Removal
 

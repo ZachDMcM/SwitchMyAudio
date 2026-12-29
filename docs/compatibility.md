@@ -5,7 +5,7 @@
 Connect your headset, open Windows Sound settings and turn the headset off. Leave its USB receiver plugged in. Check what happens to **both** the playback device and the microphone.
 
 - **Windows marks a device disconnected.** SwitchMyAudio can skip it and use the next available device you ranked.
-- **Windows still shows it as available.** The app needs a separate way to check the link. The current build can check one type of wireless receiver directly.
+- **Windows still shows it as available.** The app needs a separate way to check the wireless link. We’ve verified direct detection with one receiver.
 - **No backup is available.** SwitchMyAudio leaves that Windows default alone. It won’t pick a random speaker or mic.
 
 ## Wireless headsets
@@ -16,14 +16,16 @@ Direct detection depends on the receiver. We verified it with one USB receiver o
 
 ## What we tested
 
-SwitchMyAudio requires .NET Framework 4.8. We checked Windows device status and default selections on **one Windows 10 x64 PC**. These checks don’t measure audio quality.
+We tested `1.0.0-rc.5` on **one Windows 10 x64 PC** with .NET Framework 4.8. Ops Automators LLC digitally signed the app and installer.
 
-- **Wireless headset.** Version `1.0.0-rc.4` recognized a connected headset and a disconnected one with the headset software closed. Starting with the headset off left the speakers and desk mic selected.
-- **Speakers and desk mic.** Earlier switching tests confirmed that the headset could take over both defaults and hand them back for system sounds, media and communications.
-- **USB sharing switch.** In rc.2 the desk mic disappeared when another PC took it. Windows restored it as the default when it returned.
-- **Bluetooth headphones.** In the original prototype, the headphones handled sound while the desk mic handled input. [Try this setup in the demo](demo/earbuds.md#bluetooth-headphones-and-desk-mic).
+- **Wireless headset.** With the USB receiver plugged in and Bluetooth headphones connected, turning on the headset moved sound and input to it. Turning it off restored the headphones and desk mic.
+- **Speakers and desk mic.** We heard sound on the selected device in all five checks and saw input levels on both microphones. We played the tones after each switch settled.
+- **Bluetooth headphones.** After disconnection, Windows took about a second to move all playback roles to the speakers. The desk mic stayed selected. [Try the Bluetooth setup](demo/earbuds.md#bluetooth-headphones-and-desk-mic).
+- **Windows 11.** We tested installation in a virtual machine with no audio devices. We haven’t verified Windows 11 audio switching on hardware.
 
-Windows 11, other wireless receivers, a full sleep and wake cycle, docking, Bluetooth-only switching and audio at both ends of a call still need physical testing on this build.
+We still need to check continuous playback and speech during a call, sleep and wake, docking, Bluetooth-only switching and other receivers. Experimental link checks are off by default.
+
+If Windows always sees your headset, choose **Tray only** beside its output and mic. Rank automatic fallbacks such as speakers and a desk mic. You can then select the headset for 15 minutes from the tray.
 
 ## Other devices
 
