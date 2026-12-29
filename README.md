@@ -24,6 +24,8 @@
 >
 > Ops Automators LLC digitally signs the app and installer. This repository contains the demo and user guides. The Windows source code is private.
 >
+> **Free for personal and internal workplace use**, including private IT deployments. Share the official download link. No public mirrors or resale. [Read the Windows license](https://switchmyaudio.com/#license).
+>
 > [Download for Windows](https://switchmyaudio.com/#download) · [Release notes](https://switchmyaudio.com/#notes) · [SHA-256 checksum](https://switchmyaudio.com/downloads/SwitchMyAudio-Setup.msi.sha256)
 
 ## Headset off. Speakers still silent?
@@ -96,3 +98,5 @@ It reads device status and never records audio. Settings and diagnostic logs sta
 ---
 
 Need help? [Email SwitchMyAudio support](mailto:support@switchmyaudio.com) with your Windows version, device types and what you expected to switch. Keep diagnostic reports, device IDs and logs out of public issues.
+
+The Windows license covers the app. It grants no separate reuse rights for the guides, demo or artwork in this repository. Third-party materials retain their own licenses. [Download the notices](https://switchmyaudio.com/downloads/Third-party-notices.txt).

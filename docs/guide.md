@@ -6,6 +6,12 @@ You can [try the switches on GitHub](demo/earbuds.md#bluetooth-headphones-and-de
 
 [Download for Windows](https://switchmyaudio.com/#download) · [Release notes](https://switchmyaudio.com/#notes) · [SHA-256 checksum](https://switchmyaudio.com/downloads/SwitchMyAudio-Setup.msi.sha256)
 
+## Using SwitchMyAudio at home or work
+
+Personal use and internal workplace use are free. IT staff and authorized service providers can keep a private copy of the signed installer and deploy it unchanged within the organization they support. Keep the notices with internal copies. For anyone outside your organization, share the official download link. Public mirrors and resale are excluded.
+
+[Read the Windows license](https://switchmyaudio.com/#license) · [Save a text copy](https://switchmyaudio.com/downloads/SwitchMyAudio-License.txt) · [Third-party notices](https://switchmyaudio.com/downloads/Third-party-notices.txt)
+
 ## First run
 
 Right-click `SwitchMyAudio-Setup.msi` and open **Properties → Digital Signatures**. Select **Ops Automators LLC** and open **Details**. If the signature is missing or invalid, stop and [contact support](mailto:support@switchmyaudio.com).
