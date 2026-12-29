@@ -24,7 +24,7 @@
 >
 > Ops Automators LLC digitally signs the app and installer. This repository contains the demo and user guides. The Windows source code is private.
 >
-> The installer is still in testing. We will add the download and checksum here at launch.
+> [Download for Windows](https://switchmyaudio.com/#download) · [Release notes](https://switchmyaudio.com/#notes) · [SHA-256 checksum](https://switchmyaudio.com/downloads/SwitchMyAudio-Setup.msi.sha256)
 
 ## Headset off. Speakers still silent?
 
@@ -61,7 +61,7 @@ Close the window to keep switching in the tray. Right-click the headphones near 
 - **Wireless headsets** · Direct detection depends on the receiver. We verified one USB receiver with the headset software closed.
 - **Other devices** · SwitchMyAudio uses the connection status Windows reports. If a receiver always appears available, turning off the headset may leave sound routed to it.
 
-[See the hardware checks](docs/compatibility.md) · [Troubleshoot a missed switch](docs/guide.md#troubleshooting)
+[See the hardware checks](docs/compatibility.md) · [Get sound back on your speakers](https://switchmyaudio.com/wireless-headset-stays-connected) · [Troubleshoot a missed switch](docs/guide.md#troubleshooting)
 
 ## Common questions
 

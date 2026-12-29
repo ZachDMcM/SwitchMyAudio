@@ -4,7 +4,7 @@
 
 You can [try the switches on GitHub](demo/earbuds.md#bluetooth-headphones-and-desk-mic) without a download. This guide covers `1.0.0-rc.5` for Windows 10 x64 with .NET Framework 4.8. Read the [compatibility notes](compatibility.md) before you start.
 
-The installer is still in testing. We will add the download and checksum here at launch.
+[Download for Windows](https://switchmyaudio.com/#download) · [Release notes](https://switchmyaudio.com/#notes) · [SHA-256 checksum](https://switchmyaudio.com/downloads/SwitchMyAudio-Setup.msi.sha256)
 
 ## First run
 

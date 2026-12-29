@@ -23,7 +23,9 @@ We tested `1.0.0-rc.5` on **one Windows 10 x64 PC** with .NET Framework 4.8. Ops
 - **Bluetooth headphones.** After disconnection, Windows took about a second to move all playback roles to the speakers. The desk mic stayed selected. [Try the Bluetooth setup](demo/earbuds.md#bluetooth-headphones-and-desk-mic).
 - **Windows 11.** We tested installation in a virtual machine with no audio devices. We haven’t verified Windows 11 audio switching on hardware.
 
-We still need to check continuous playback and speech during a call, sleep and wake, docking, Bluetooth-only switching and other receivers. Experimental link checks are off by default.
+On the same Windows 10 PC, the tester reported a successful live call and confirmed that switching worked after reconnecting the receiver, waking the PC and restarting Windows. We didn’t time any audio gaps during the call.
+
+We still need to check docking, Bluetooth-only switching and other receivers. Experimental link checks are off by default.
 
 If Windows always sees your headset, choose **Tray only** beside its output and mic. Rank automatic fallbacks such as speakers and a desk mic. You can then select the headset for 15 minutes from the tray.
 
