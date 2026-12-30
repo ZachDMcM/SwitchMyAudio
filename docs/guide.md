@@ -8,17 +8,33 @@ You can [try the switches on GitHub](demo/earbuds.md#bluetooth-headphones-and-de
 
 ## Using SwitchMyAudio at home or work
 
-Personal use and internal workplace use are free. IT staff and authorized service providers can keep a private copy of the signed installer and deploy it unchanged within the organization they support. Keep the notices with internal copies. For anyone outside your organization, share the official download link. Public mirrors and resale are excluded.
+Personal use and internal workplace use are free. **v2.0 is the license version.** The Windows preview is still `1.0.0-rc.5`. If you already have rc.5, you can keep using your existing copy under the terms that came with it. You don’t need to reinstall just to keep using it.
 
-[Read the Windows license](https://switchmyaudio.com/#license) · [Save a text copy](https://switchmyaudio.com/downloads/SwitchMyAudio-License.txt) · [Third-party notices](https://switchmyaudio.com/downloads/Third-party-notices.txt)
+[Read the Windows license](https://switchmyaudio.com/#license) · [Save v2.0 as text](https://switchmyaudio.com/downloads/SwitchMyAudio-License-v2.0.txt) · [Earlier v1.0 terms](https://switchmyaudio.com/downloads/SwitchMyAudio-License-v1.0.txt) · [Third-party notices](https://switchmyaudio.com/downloads/Third-party-notices.txt)
+
+## Install or upgrade
+
+1. [Download the installer](https://switchmyaudio.com/#download). Right-click `SwitchMyAudio-Setup.msi` and open **Properties → Digital Signatures**. Select **Ops Automators LLC** and open **Details**. If the signature is missing or invalid, the publisher differs or Windows warns you about the file, stop and [contact support](mailto:support@switchmyaudio.com).
+2. If SwitchMyAudio is running, choose **Exit** from its tray menu. Close any other audio switcher, then open the installer and choose **Next**.
+3. Read the agreement. You can choose **Save a copy** before deciding. To decline, choose **Cancel** and confirm. Your existing installation and saved priorities stay in place.
+4. To agree, select the unchecked box labeled **I have read and agree to the SwitchMyAudio End-User License Agreement v2.0.** Then choose **Accept and continue**. That button confirms acceptance. If you go back to the agreement, the box resets.
+5. Choose whether to create a desktop shortcut and start automatically at sign-in. Both options start checked. Choose **Next → Install → Finish**.
+
+Setup installs for your Windows account. You’ll find `License.txt`, `Read me.txt` and `Third-party notices.txt` beside the app in `%LOCALAPPDATA%\Programs\SwitchMyAudio`. Upgrading keeps your saved device priorities.
+
+### Unattended deployment for IT
+
+An authorized representative must first review the [v2.0 terms](https://switchmyaudio.com/downloads/SwitchMyAudio-License-v2.0.txt) and expressly accept them for the organization. Save the terms and keep a record of that approval internally. Running the command alone does not constitute acceptance.
+
+After approval, authorized IT staff or service providers can privately deploy the unchanged, signed installer for that organization. Keep the guide and notices with each copy. From the installer folder, run this command in each user’s Windows account for a new installation or upgrade.
+
+```cmd
+msiexec /i SwitchMyAudio-Setup.msi /qn ACCEPT_EULA=v2.0
+```
+
+Omitting the versioned confirmation blocks unattended installs and upgrades. Repair and removal don’t require fresh acceptance. For anyone outside your organization, share the [official download link](https://switchmyaudio.com/#download). Public mirrors and resale are excluded.
 
 ## First run
-
-Right-click `SwitchMyAudio-Setup.msi` and open **Properties → Digital Signatures**. Select **Ops Automators LLC** and open **Details**. If the signature is missing or invalid, stop and [contact support](mailto:support@switchmyaudio.com).
-
-Run the installer for your Windows account. Setup offers a desktop shortcut and startup at sign-in. If you already use another audio switcher, exit it first so the two apps don’t compete.
-
-Setup saves `License.txt` and `Third-party notices.txt` in `%LOCALAPPDATA%\Programs\SwitchMyAudio`. If you installed rc.5 before these files were included, exit SwitchMyAudio from the tray and run the latest installer to add them. Your saved device priorities stay in place.
 
 Connect each device once so Windows knows about it. Open SwitchMyAudio from Start or select the headphones near the clock.
 
