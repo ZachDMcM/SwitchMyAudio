@@ -39,7 +39,7 @@ Omitting the versioned confirmation blocks unattended installs and upgrades. Rep
 Connect each device once so Windows knows about it. Open SwitchMyAudio from Start or select the headphones near the clock.
 
 1. Open **Outputs**. Select **Add** next to your wireless headset, Bluetooth headphones and speakers. Use the arrows to put your first choice at the top.
-2. Open **Microphones**. Add your preferred mic, then a backup. Leave either list empty to keep Windows in charge of that side.
+2. Open **Microphones**. Add just your desk mic to keep it selected whenever it’s available. If you want a backup, put it second. Leave either list empty to keep Windows in charge of that side.
 3. Check your speaker volume and which mic is live before you choose **Save & apply**. This can move sound to the room or change the mic a call uses. The app leaves volume and mute alone.
 4. Choose **System Default** for both devices in your game or calling app. Close the SwitchMyAudio window. The tray icon stays near the clock.
 
