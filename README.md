@@ -10,12 +10,13 @@
 </p>
 
 <p align="center">
-  <strong>Automatic audio and microphone switching for Windows</strong><br>
-  Rank your outputs and mics separately. SwitchMyAudio picks the first available device in each list.
+  <strong>Set your audio priorities. Switch devices automatically on Windows.</strong><br>
+  Rank your headphones and speakers. SwitchMyAudio selects the first available output on your list.<br>
+  Keep one default microphone, rank a backup or let Windows manage your mic.
 </p>
 
 <p align="center">
-  <a href="docs/demo/earbuds.md#bluetooth-headphones-and-desk-mic"><strong>Try the demo →</strong></a> ·
+  <a href="https://switchmyaudio.com/#demo"><strong>Try the browser demo →</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#compatibility">Compatibility</a>
 </p>
@@ -28,11 +29,11 @@
 >
 > [Download for Windows](https://switchmyaudio.com/#download) · [Release notes](https://switchmyaudio.com/#notes) · [SHA-256 checksum](https://switchmyaudio.com/downloads/SwitchMyAudio-Setup.msi.sha256)
 
-## Headset off. Speakers still silent?
+## Which device takes priority?
 
-Windows can keep sending sound to a USB receiver even when your headset is off. With a supported receiver, SwitchMyAudio can detect the disconnect and switch to your next available device. You can leave the receiver plugged in.
+In the demo, the wireless headset comes first, Bluetooth headphones second and speakers third. Turn on the headset while Bluetooth is connected. The headset takes over. Turn it off and sound returns to your headphones. Disconnect those too and the speakers take over.
 
-In this example, the wireless headset takes priority for both sound and input. Turn it off and the desk mic takes over.
+The microphone has its own list. Here the headset mic comes first and the desk mic is its backup.
 
 | Try a setup | Audio output and mic |
 | --- | --- |
@@ -45,7 +46,7 @@ In this example, the wireless headset takes priority for both sound and input. T
 ## Quick start
 
 1. In **Outputs**, put your wireless headset first, Bluetooth headphones second and speakers third. Skip any devices you don’t use.
-2. In **Microphones**, put the headset mic above the desk mic. Prefer the desk mic all day? Add just that one.
+2. In **Microphones**, add just your desk mic to keep it selected whenever it’s available. If you unplug it often, [set a backup mic](https://switchmyaudio.com/windows-audio-device-priority#inputs). To match the demo, put the headset mic first and the desk mic second.
 3. Choose **Save &amp; apply**. Set your game or calling app to **System Default** for sound and input.
 
 <p align="center">
@@ -60,7 +61,7 @@ Close the window to keep switching in the tray. Right-click the headphones near 
 ## Compatibility
 
 - **Windows** · We tested playback and microphone switching on one Windows 10 x64 PC. The Windows 11 installation tests ran in a virtual machine without audio devices.
-- **Wireless headsets** · Direct detection depends on the receiver. We verified one USB receiver with the headset software closed.
+- **Wireless headsets** · Some USB receivers stay visible to Windows when the headset is off. SwitchMyAudio can detect the disconnect directly on supported receivers. We verified one receiver with the headset software closed. [Check how Windows sees your receiver](https://switchmyaudio.com/wireless-headset-stays-connected#receiver).
 - **Other devices** · SwitchMyAudio uses the connection status Windows reports. If a receiver always appears available, turning off the headset may leave sound routed to it.
 
 [See the hardware checks](docs/compatibility.md) · [Get sound back on your speakers](https://switchmyaudio.com/wireless-headset-stays-connected) · [Troubleshoot a missed switch](docs/guide.md#troubleshooting)
@@ -70,7 +71,7 @@ Close the window to keep switching in the tray. Right-click the headphones near 
 <details>
 <summary><strong>Can I use Bluetooth headphones with a separate microphone?</strong></summary>
 
-Yes. Add the headphones to Outputs and your desk mic to Microphones. You can listen in stereo while you talk through the desk mic.
+Yes. Add the headphones to Outputs and your desk mic to Microphones. You can listen in stereo while you talk through the desk mic. [Check which mic Windows is using](https://switchmyaudio.com/bluetooth-headphones-separate-microphone#check).
 
 </details>
 
