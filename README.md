@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  Free preview for Windows 10 x64<br>
-  <code>1.0.0-rc.5</code> · .NET Framework 4.8<br>
+  Free for Windows 10 x64<br>
+  <code>1.0.0</code> · .NET Framework 4.8<br>
   Signed by Ops Automators LLC
 </p>
 
@@ -44,14 +44,14 @@ Pick a row and try either switch. The [browser demo](https://switchmyaudio.com/#
 3. **Save &amp; apply.** Check your volume first. This changes your Windows defaults. Choose **System Default** for sound and input in your game or calling app.
 
 <p align="center">
-  <img src="docs/images/ranked.png" width="550" alt="Sample output order with the wireless headset active, Bluetooth headphones second and speakers third.">
+  <img src="docs/images/ranked.png" width="550" alt="Sample order with the wireless headset first, Bluetooth headphones second and speakers third. The speakers are currently selected.">
 </p>
 
-Close the window to keep switching in the tray. Right-click the headphones near the clock to pause or [pick a device for 15 minutes](docs/guide.md#temporary-choices).
+Press **F1** for six offline guides. Close the window to keep switching in the tray. Right-click the headphones near the clock to pause or [pick a device for 15 minutes](docs/guide.md#temporary-choices).
 
 ## Compatibility
 
-- **Windows 10 x64.** We tested audio switching on one physical PC. On Windows 11, we verified installation and startup in a virtual machine without audio devices.
+- **Windows 10 x64.** We tested switching on one physical PC. Our Windows 11 installation and startup tests used a virtual machine without audio devices.
 - **Wireless headsets.** Some USB receivers stay visible to Windows when the headset is off. Direct detection requires a supported receiver. We’ve verified one so far. [Check your receiver](https://switchmyaudio.com/wireless-headset-stays-connected#receiver).
 - **Other devices.** SwitchMyAudio uses the connection status Windows reports. If no device on a list is available, it leaves that Windows default alone.
 

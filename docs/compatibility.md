@@ -16,7 +16,9 @@ Direct detection depends on the receiver. We verified it with one USB receiver o
 
 ## What we tested
 
-We tested `1.0.0-rc.5` on **one Windows 10 x64 PC** with .NET Framework 4.8. Ops Automators LLC digitally signed the app and installer.
+Ops Automators LLC signed the `1.0.0` Windows app and installer. On **one Windows 10 x64 PC** with .NET Framework 4.8, the stable app’s device choices matched Windows across the speaker and microphone roles.
+
+The listening and call tests below used `1.0.0-rc.5` on the same PC.
 
 - **Wireless headset.** With the USB receiver plugged in and Bluetooth headphones connected, turning on the headset moved sound and input to it. Turning it off restored the headphones and desk mic.
 - **Speakers and desk mic.** We heard sound on the selected device in all five checks and saw input levels on both microphones. We played the tones after each switch settled.
